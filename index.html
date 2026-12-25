@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Village Shoe Service | Design concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--espresso:#261811;--leather:#99562a;--leather-d:#7c4420;--tan:#dcb98e;--cream:#f8f2e8;--soft:#6c5a4d;--line:#e7dac6}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font:400 16.5px/1.65 'Work Sans',sans-serif;color:var(--espresso);background:var(--cream)}
+h1,h2,h3{font-family:'Zilla Slab',serif;line-height:1.1;font-weight:700}
+h2{font-size:clamp(1.9rem,3.8vw,2.7rem);margin-bottom:12px}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.ribbon{background:#f7d774;color:#241c05;text-align:center;font-size:.83rem;font-weight:600;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:var(--espresso);color:#f8efe2}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:74px}
+.logo{text-decoration:none;font:700 1.4rem 'Zilla Slab',serif;line-height:1.1}
+.logo span{display:block;font:500 .68rem 'Work Sans',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--tan)}
+nav{display:flex;gap:26px;font-weight:500}
+nav a{text-decoration:none}
+nav a:hover{color:var(--tan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;border-radius:6px;text-decoration:none;font-weight:600;border:2px solid transparent}
+.btn-leather{background:var(--leather);color:#fff}
+.btn-leather:hover{background:var(--leather-d)}
+.btn-line{border-color:rgba(248,239,226,.45);color:#f8efe2}
+.btn-line:hover{border-color:#f8efe2}
+.hero{background:var(--espresso);color:#f8efe2;padding:58px 0 74px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:52px;align-items:center}
+.eyebrow{color:var(--tan);font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;margin-bottom:14px}
+h1{font-size:clamp(2.6rem,6vw,4.2rem);margin-bottom:18px}
+.hero p.lead{color:#d9c8b4;font-size:1.14rem;max-width:46ch;margin-bottom:28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.photo{justify-self:center;width:100%;max-width:500px}
+.photo img{width:100%;border-radius:10px;border:8px solid #f8efe2;box-shadow:0 30px 60px -24px rgba(0,0,0,.7)}
+.photo p{margin-top:12px;font-size:.9rem;color:var(--tan);text-align:center}
+.turn{background:var(--tan);text-align:center;font-weight:500;padding:14px 20px}
+section.pad{padding:80px 0}
+.intro{color:var(--soft);max-width:60ch;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px 26px;border-top:5px solid var(--leather)}
+.card h3{font-size:1.35rem;margin-bottom:8px}
+.card p{color:var(--soft);font-size:.97rem}
+.awards{background:#fff;border-block:1px solid var(--line)}
+.plaques{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.plaques figure{text-align:center}
+.plaques img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}
+.plaques figcaption{margin-top:12px;font:700 1.08rem 'Zilla Slab',serif;line-height:1.25}
+.plaques figcaption span{display:block;font:400 .9rem 'Work Sans',sans-serif;color:var(--soft)}
+.more{margin-top:30px;color:var(--soft);font-size:.95rem}
+.owner .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.owner p{color:var(--soft);margin-bottom:14px}
+.brands{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin-top:8px}
+.brands li{border:1.5px solid var(--leather);border-radius:30px;padding:8px 18px;font-weight:500;color:var(--leather-d)}
+.visit{background:var(--espresso);color:#f8efe2}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.visit a{color:var(--tan)}
+.visit a.btn-leather{color:#fff}
+.visit table{width:100%;border-collapse:collapse}
+.visit td{padding:12px 0;border-bottom:1px solid rgba(248,239,226,.16)}
+.visit td:last-child{text-align:right;font-weight:600}
+footer{background:#1a100b;color:#a8937f;font-size:.9rem;padding:26px 0}
+.callbar{display:none}
+@media(max-width:900px){.hero .wrap,.owner .wrap,.visit .wrap{grid-template-columns:1fr;gap:34px}.grid,.plaques{grid-template-columns:repeat(2,1fr)}nav{display:none}}
+@media(max-width:620px){
+  .grid{grid-template-columns:1fr}
+  .hero{padding:36px 0 50px}
+  section.pad{padding:56px 0}
+  .bar .btn{display:none}
+  footer{padding-bottom:100px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:13px 10px;background:var(--cream);border-top:1px solid var(--line)}
+  .callbar .btn{width:100%;padding:12px 6px;white-space:nowrap}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Design concept for Village Shoe Service by Dylan Roe, <a href="tel:+14042451926">(404) 245-1926</a>. Not their official website.</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Village Shoe Service<span>Tucker since 1969</span></a>
+    <nav><a href="#services">Services</a><a href="#awards">Awards</a><a href="#comfort">Comfort</a><a href="#visit">Visit</a></nav>
+    <a class="btn btn-leather" href="tel:+17709387463">770-938-7463</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Shoe repair and shoe store in downtown Tucker</p>
+      <h1>Good shoes are worth repairing.</h1>
+      <p class="lead">A family owned shop serving Tucker and Atlanta since 1969, led by an award winning craftsman and Certified Pedorthist.</p>
+      <div class="actions">
+        <a class="btn btn-leather" href="tel:+17709387463">Call 770-938-SHOE</a>
+        <a class="btn btn-line" href="#visit">Hours and directions</a>
+      </div>
+    </div>
+    <div class="photo">
+      <img data-w="900" src="img/grandsilvercup2003.jpg" alt="Larry Schupbach holding the Grand Silver Cup in his shop">
+      <p>Larry Schupbach Jr. with the Grand Silver Cup</p>
+    </div>
+  </div>
+</section>
+
+<div class="turn">Current turnaround is 4 to 8 weeks. Custom re-crafting and rebuilding can take longer.</div>
+
+<section class="pad" id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="intro">Bring in the pair you do not want to give up.</p>
+    <div class="grid">
+      <div class="card"><h3>Shoe and boot repair</h3><p>Soles, heels and leather work on the footwear you rely on.</p></div>
+      <div class="card"><h3>Factory quality re-crafting</h3><p>A full rebuild that can make worn shoes look new, for a fraction of the price of a new pair.</p></div>
+      <div class="card"><h3>Orthopedic service</h3><p>A Certified Pedorthist works with doctors to help with foot pain through orthoses and proper footwear.</p></div>
+      <div class="card"><h3>Custom sandals</h3><p>Sandals made and fitted to you.</p></div>
+      <div class="card"><h3>Quality footwear</h3><p>Shoes and boots for just about every occupation.</p></div>
+      <div class="card"><h3>Keys made</h3><p>Pick up a new key while you drop off your shoes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad awards" id="awards">
+  <div class="wrap">
+    <h2>Award winning craftsmanship</h2>
+    <p class="intro">Recognized by the Shoe Service Institute of America. Larry now serves as a judge for its shoe re-crafting competition.</p>
+    <div class="plaques">
+      <figure><img data-w="500" src="img/100thyear.jpg" alt="Grand Silver Cup plaque, 2003"><figcaption>Grand Silver Cup<span>2003, international contest</span></figcaption></figure>
+      <figure><img data-w="500" src="img/casual1stplace2003.jpg" alt="Casual shoe repair first place plaque"><figcaption>1st Place, Casual Shoe<span>2003</span></figcaption></figure>
+      <figure><img data-w="500" src="img/southsilvercupaward.jpg" alt="South Silver Cup plaque"><figcaption>South Silver Cup<span>2002</span></figcaption></figure>
+      <figure><img data-w="500" src="img/halfsole.jpg" alt="Half sole and heel second place plaque"><figcaption>2nd Place, Half Sole and Heel<span>2002</span></figcaption></figure>
+    </div>
+    <p class="more">Also: Southeastern Blue Ribbon (1998), Southeastern Silver Cup (1997) and Eastern Red Ribbon (1995).</p>
+  </div>
+</section>
+
+<section class="pad owner" id="comfort">
+  <div class="wrap">
+    <div>
+      <h2>A family shop</h2>
+      <p>Village Shoe Service is owned and run by family. Larry Schupbach Jr., the owner, has won several awards for craftsmanship and for upholding high standards in shoe repair.</p>
+      <p>We are experts on what we sell, and your satisfaction is guaranteed.</p>
+    </div>
+    <div>
+      <h2>Comfort brands</h2>
+      <p>Insoles and comfort footwear we carry include:</p>
+      <ul class="brands"><li>Aetrex</li><li>Apex</li><li>Birkenstock</li><li>Lynco</li><li>Powerstep</li><li>Spenco</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="pad visit" id="visit">
+  <div class="wrap">
+    <div>
+      <h2>Find us</h2>
+      <p>4286 Railroad Avenue<br>Tucker, GA 30084<br>At Main Street and Railroad Avenue</p>
+      <p style="margin:14px 0 24px">Phone <a href="tel:+17709387463">770-938-7463</a><br>Email <a href="mailto:Larry@villageshoeservice.com">Larry@villageshoeservice.com</a></p>
+      <a class="btn btn-leather" href="https://www.google.com/maps/search/?api=1&amp;query=4286+Railroad+Ave+Tucker+GA+30084">Get directions</a>
+    </div>
+    <div>
+      <h2>Hours</h2>
+      <table>
+        <tr><td>Tuesday to Friday</td><td>10 am to 6 pm</td></tr>
+        <tr><td>Saturday to Monday</td><td>Closed</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Village Shoe Service, 4286 Railroad Avenue, Tucker, Georgia</div></footer>
+
+<div class="callbar"><a class="btn btn-leather" href="tel:+17709387463">Call now</a></div>
+</body>
+</html>
